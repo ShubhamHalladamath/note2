@@ -12,7 +12,7 @@ const NotesList = () => {
   // Fallback for unauthenticated users
   if (!user) return <p className="text-center mt-10 text-gray-400">⚠️ Please log in first to view your notes.</p>;
 
-  // 🔁 Refresh handler (Logic remains identical)
+
   const handleRefresh = async () => {
     try {
       setLoading(true);
